@@ -1,8 +1,8 @@
 {
   "packageName": "personal.tv.pearl",
-  "versionCode": 9,
-  "versionName": "3.2.4",
-  "apkUrl": "https://github.com/zhoulonghao520/LIVETV-AutoUpdate/releases/download/pearl-v3.2.4/GuangdongTV-3.2.4.apk",
-  "sha256": "153546df74042a874d3b87c80c6a329b27482b6c4ad1bb14258a53cb2b0d330e",
-  "sizeBytes": 117214
+  "versionCode": 10,
+  "versionName": "3.2.5",
+  "apkUrl": "https://github.com/zhoulonghao520/LIVETV-AutoUpdate/releases/download/pearl-v3.2.5/GuangdongTV-3.2.5.apk",
+  "sha256": "8f2e1b4e261fd394d7c5a86a4c18d6de5142d9357a9546bfb3739155a67d7616",
+  "sizeBytes": 117215
 }
