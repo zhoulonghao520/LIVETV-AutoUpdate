@@ -1,8 +1,8 @@
 {
   "packageName": "personal.tv.cctv",
-  "versionCode": 3,
-  "versionName": "1.0.2",
-  "apkUrl": "https://github.com/zhoulonghao520/LIVETV-AutoUpdate/releases/download/cctv-v1.0.2/CCTV-1.0.2.apk",
-  "sha256": "3e6cbacb66fe98556c8f2f040126a35febdc1d173d6d08d1c742224165c70333",
-  "sizeBytes": 85438
+  "versionCode": 4,
+  "versionName": "1.0.3",
+  "apkUrl": "https://github.com/zhoulonghao520/LIVETV-AutoUpdate/releases/download/cctv-v1.0.3/CCTV-1.0.3.apk",
+  "sha256": "d65f6c5be49604ec1451ee0906287fc7b6fed9a1304a4829c3af5603b44d4c3d",
+  "sizeBytes": 85819
 }
